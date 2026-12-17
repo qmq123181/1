@@ -72,6 +72,7 @@
 | [`百度贴吧`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/BaiduTieba.sgmodule) | 过滤百度贴吧广告 |
 | [`看理想`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Vistopia.sgmodule) | 过滤看理想部分广告，解锁会员广告及无限畅听，暂不支持数字图书馆。 视频解析：进入视频课程详情页，点击右上角分享并复制链接，在浏览器中打开，进入播放面板后点击任意一集即可自动解析。 |
 | [`知乎`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ZhiHu.sgmodule) | 过滤知乎广告 |
+| [`红果短剧去广告`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Hongguo_remove_ads.sgmodule) | 红果短剧去广告：规则拦截开屏、信息流、贴片与广告 SDK 域名，默认不启用 MITM |
 | [`网易云音乐`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/NeteaseMusic.sgmodule) | 网易云音乐去广告与界面净化（评论区、主页、底部 Tab、发现页、我的页面） |
 | [`网易云音乐会员`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/NeteaseMusic_VIP.sgmodule) | 解锁网易云音乐会员歌曲、会员皮肤与会员等级标识（Cookie 由 App 自动读取）。 |
 | [`美团`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/MeiTuan.sgmodule) | 过滤美团广告，需卸载重装。 |

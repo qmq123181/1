@@ -139,26 +139,29 @@
 45. **知乎** — 过滤知乎广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ZhiHu.sgmodule`
 
-46. **网易云音乐** — 网易云音乐去广告与界面净化（评论区、主页、底部 Tab、发现页、我的页面）
+46. **红果短剧去广告** — 红果短剧去广告：规则拦截开屏、信息流、贴片与广告 SDK 域名，默认不启用 MITM
+   `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Hongguo_remove_ads.sgmodule`
+
+47. **网易云音乐** — 网易云音乐去广告与界面净化（评论区、主页、底部 Tab、发现页、我的页面）
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/NeteaseMusic.sgmodule`
 
-47. **网易云音乐会员** — 解锁网易云音乐会员歌曲、会员皮肤与会员等级标识（Cookie 由 App 自动读取）。
+48. **网易云音乐会员** — 解锁网易云音乐会员歌曲、会员皮肤与会员等级标识（Cookie 由 App 自动读取）。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/NeteaseMusic_VIP.sgmodule`
 
-48. **美团** — 过滤美团广告，需卸载重装。
+49. **美团** — 过滤美团广告，需卸载重装。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/MeiTuan.sgmodule`
 
-49. **节点 IP 质量检测 · 混合模式** — 常用单项直接显示原生结果；多项检测进入 Rewrite v2 网页按需选择并合并展示。
+50. **节点 IP 质量检测 · 混合模式** — 常用单项直接显示原生结果；多项检测进入 Rewrite v2 网页按需选择并合并展示。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ipquality-web-test.sgmodule`
 
-50. **酷安** — 过滤酷安广告
+51. **酷安** — 过滤酷安广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/CoolApk.sgmodule`
 
-51. **铁路12306** — 过滤铁路12306广告
+52. **铁路12306** — 过滤铁路12306广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Railway12306.sgmodule`
 
-52. **闲鱼** — 过滤闲鱼广告
+53. **闲鱼** — 过滤闲鱼广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Goofish.sgmodule`
 
-53. **高德地图** — 过滤高德地图广告
+54. **高德地图** — 过滤高德地图广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Amap.sgmodule`
