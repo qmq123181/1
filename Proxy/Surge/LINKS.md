@@ -82,86 +82,89 @@
 26. **京东** — 过滤京东广告；详情页嵌入历史比价表格图（首次需打开【慢慢买App-我的】提示 CK 获取成功）。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/JingDong.sgmodule`
 
-27. **可莉广告过滤器** — 可莉自用的广告过滤器
+27. **内存流量监控** — 面板显示 Surge 内存、运行时长、接口速率与 Tailscale 状态，需开启 http-api-mcp
+   `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/MemoryTraffic.sgmodule`
+
+28. **可莉广告过滤器** — 可莉自用的广告过滤器
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Remove_ads_by_keli.sgmodule`
 
-28. **哔哩哔哩** — 过滤哔哩哔哩广告
+29. **哔哩哔哩** — 过滤哔哩哔哩广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Bilibili.sgmodule`
 
-29. **墨鱼手记页一键添加插件** — Loon 网页资源订阅转换页，用于一键生成插件链接。
+30. **墨鱼手记页一键添加插件** — Loon 网页资源订阅转换页，用于一键生成插件链接。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ScriptHub.Loon.sgmodule`
 
-30. **小红书** — 过滤小红书广告，去除水印
+31. **小红书** — 过滤小红书广告，去除水印
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/RedNote.sgmodule`
 
-31. **帆书** — 过滤帆书（樊登读书）广告
+32. **帆书** — 过滤帆书（樊登读书）广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/FanShu.sgmodule`
 
-32. **广告平台拦截器** — 广告平台域名基础拦截，所有去广告模块的依赖，须排在最前
+33. **广告平台拦截器** — 广告平台域名基础拦截，所有去广告模块的依赖，须排在最前
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/BlockAdvertisers.sgmodule`
 
-33. **微信** — 微信公众号、小程序去广告以及微信外部链接解锁
+34. **微信** — 微信公众号、小程序去广告以及微信外部链接解锁
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/WeChat.sgmodule`
 
-34. **微博去广告** — 过滤微博广告及去除各部分推广模块
+35. **微博去广告** — 过滤微博广告及去除各部分推广模块
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Weibo_remove_ads.sgmodule`
 
-35. **快手去广告** — 移除开屏广告、视频流广告、底栏皮肤、右下角悬浮推广，精简我的页面。
+36. **快手去广告** — 移除开屏广告、视频流广告、底栏皮肤、右下角悬浮推广，精简我的页面。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/KuaiShou_remove_ads.sgmodule`
 
-36. **拼多多** — 过滤拼多多广告
+37. **拼多多** — 过滤拼多多广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/PinDuoDuo.sgmodule`
 
-37. **本机开发服务回环** — 旧版本地回环模块，功能已由 Surge 官方 Local Device Loopback 承担，仅保留旧链接兼容。
+38. **本机开发服务回环** — 旧版本地回环模块，功能已由 Surge 官方 Local Device Loopback 承担，仅保留旧链接兼容。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/reflec.sgmodule`
 
-38. **波点音乐** — 过滤波点音乐广告，解锁会员功能。 使用前请在BoxJS中添加订阅https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/boxjs.json并同意相关免责声明，或添加持久化数据「KUWO_AGREE 我同意」。
+39. **波点音乐** — 过滤波点音乐广告，解锁会员功能。 使用前请在BoxJS中添加订阅https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/boxjs.json并同意相关免责声明，或添加持久化数据「KUWO_AGREE 我同意」。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/BodianMusic.sgmodule`
 
-39. **淘宝** — 过滤淘宝广告
+40. **淘宝** — 过滤淘宝广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/TaoBao.sgmodule`
 
-40. **滴滴** — 过滤滴滴广告
+41. **滴滴** — 过滤滴滴广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/DiDi.sgmodule`
 
-41. **番茄小说去广告** — 移除番茄小说开屏广告、移除文章底部和章末广告、移除听书页面广告、移除悬浮部件和底栏多余的福利标签。
+42. **番茄小说去广告** — 移除番茄小说开屏广告、移除文章底部和章末广告、移除听书页面广告、移除悬浮部件和底栏多余的福利标签。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/DragonRead_remove_ads.sgmodule`
 
-42. **百度网盘** — 过滤百度网盘广告，解锁部分SVIP功能。
+43. **百度网盘** — 过滤百度网盘广告，解锁部分SVIP功能。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/BaiduNetDisk.sgmodule`
 
-43. **百度贴吧** — 过滤百度贴吧广告
+44. **百度贴吧** — 过滤百度贴吧广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/BaiduTieba.sgmodule`
 
-44. **看理想** — 过滤看理想部分广告，解锁会员广告及无限畅听，暂不支持数字图书馆。 视频解析：进入视频课程详情页，点击右上角分享并复制链接，在浏览器中打开，进入播放面板后点击任意一集即可自动解析。
+45. **看理想** — 过滤看理想部分广告，解锁会员广告及无限畅听，暂不支持数字图书馆。 视频解析：进入视频课程详情页，点击右上角分享并复制链接，在浏览器中打开，进入播放面板后点击任意一集即可自动解析。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Vistopia.sgmodule`
 
-45. **知乎** — 过滤知乎广告
+46. **知乎** — 过滤知乎广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ZhiHu.sgmodule`
 
-46. **红果短剧去广告** — 红果短剧去广告：规则拦截开屏、信息流、贴片与广告 SDK 域名，默认不启用 MITM
+47. **红果短剧去广告** — 红果短剧去广告：规则拦截开屏、信息流、贴片与广告 SDK 域名，默认不启用 MITM
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Hongguo_remove_ads.sgmodule`
 
-47. **网易云音乐** — 网易云音乐去广告与界面净化（评论区、主页、底部 Tab、发现页、我的页面）
+48. **网易云音乐** — 网易云音乐去广告与界面净化（评论区、主页、底部 Tab、发现页、我的页面）
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/NeteaseMusic.sgmodule`
 
-48. **网易云音乐会员** — 解锁网易云音乐会员歌曲、会员皮肤与会员等级标识（Cookie 由 App 自动读取）。
+49. **网易云音乐会员** — 解锁网易云音乐会员歌曲、会员皮肤与会员等级标识（Cookie 由 App 自动读取）。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/NeteaseMusic_VIP.sgmodule`
 
-49. **美团** — 过滤美团广告，需卸载重装。
+50. **美团** — 过滤美团广告，需卸载重装。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/MeiTuan.sgmodule`
 
-50. **节点 IP 质量检测 · 混合模式** — 常用单项直接显示原生结果；多项检测进入 Rewrite v2 网页按需选择并合并展示。
+51. **节点 IP 质量检测 · 混合模式** — 常用单项直接显示原生结果；多项检测进入 Rewrite v2 网页按需选择并合并展示。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ipquality-web-test.sgmodule`
 
-51. **酷安** — 过滤酷安广告
+52. **酷安** — 过滤酷安广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/CoolApk.sgmodule`
 
-52. **铁路12306** — 过滤铁路12306广告
+53. **铁路12306** — 过滤铁路12306广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Railway12306.sgmodule`
 
-53. **闲鱼** — 过滤闲鱼广告
+54. **闲鱼** — 过滤闲鱼广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Goofish.sgmodule`
 
-54. **高德地图** — 过滤高德地图广告
+55. **高德地图** — 过滤高德地图广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Amap.sgmodule`

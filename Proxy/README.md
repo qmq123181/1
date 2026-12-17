@@ -53,6 +53,7 @@
 | [`qx_ximalaya`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ximalaya.sgmodule) | 过滤喜马拉雅广告，解锁会员音质。 |
 | [`中国联通`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ChinaUnicom.sgmodule) | 过滤中国联通广告 |
 | [`京东`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/JingDong.sgmodule) | 过滤京东广告；详情页嵌入历史比价表格图（首次需打开【慢慢买App-我的】提示 CK 获取成功）。 |
+| [`内存流量监控`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/MemoryTraffic.sgmodule) | 面板显示 Surge 内存、运行时长、接口速率与 Tailscale 状态，需开启 http-api-mcp |
 | [`可莉广告过滤器`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Remove_ads_by_keli.sgmodule) | 可莉自用的广告过滤器 |
 | [`哔哩哔哩`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Bilibili.sgmodule) | 过滤哔哩哔哩广告 |
 | [`墨鱼手记页一键添加插件`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ScriptHub.Loon.sgmodule) | Loon 网页资源订阅转换页，用于一键生成插件链接。 |
