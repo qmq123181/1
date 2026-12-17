@@ -28,7 +28,7 @@
 | 模块 | 用途（= `#!desc` / commit message） |
 |---|---|
 | [`123云盘`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/123Pan.sgmodule) | 过滤123云盘应用端及网页端广告，解除网页端流量1G下载限制（请单文件下载，不要文件夹或多文件下载）。 |
-| [`ADs-重写`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ADs2.sgmodule) | 广告与推广位的重写合集，按 App 分批处理开屏、信息流与弹窗（配合 ADs 规则使用） |
+| [`ADs`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ADs.sgmodule) | 广告与推广位的重写合集，按 App 分批处理开屏、信息流与弹窗（配合 ADs 规则使用） |
 | [`APP`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/APP.sgmodule) | 常用 App 会员与功能解锁合集（B 站画质已独立成 Bilibili_1080p 模块） |
 | [`Bilibili 1080P`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Bilibili_1080p.sgmodule) | 哔哩哔哩客户端画质解锁，改写 myinfo 接口解锁高码率档位 |
 | [`BoxJs`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/boxjs.rewrite.loon.sgmodule) | BoxJS 数据管理页（重写版），用于查看与管理各脚本的持久化数据 |

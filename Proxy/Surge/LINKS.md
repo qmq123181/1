@@ -7,8 +7,8 @@
 1. **123云盘** — 过滤123云盘应用端及网页端广告，解除网页端流量1G下载限制（请单文件下载，不要文件夹或多文件下载）。
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/123Pan.sgmodule`
 
-2. **ADs-重写** — 广告与推广位的重写合集，按 App 分批处理开屏、信息流与弹窗（配合 ADs 规则使用）
-   `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ADs2.sgmodule`
+2. **ADs** — 广告与推广位的重写合集，按 App 分批处理开屏、信息流与弹窗（配合 ADs 规则使用）
+   `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/ADs.sgmodule`
 
 3. **APP** — 常用 App 会员与功能解锁合集（B 站画质已独立成 Bilibili_1080p 模块）
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/APP.sgmodule`
