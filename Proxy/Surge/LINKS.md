@@ -168,3 +168,6 @@
 
 55. **高德地图** — 过滤高德地图广告
    `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Amap.sgmodule`
+
+56. **Spotify** — 会员配置、首页与搜索页去广告，含歌词补全与双语翻译
+   `https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Spotify.sgmodule`

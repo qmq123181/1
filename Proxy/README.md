@@ -46,6 +46,7 @@
 | [`Script-Hub`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Script-Hub.sgmodule) | 把 Rewrite、Rule 和 JavaScript 资源转换成 Surge 可识别的格式。 |
 | [`Skip Proxy and Real-IP Lists`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/SkipProxy.sgmodule) | 跳过部分应用的代理检测 |
 | [`Soul`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Soul.sgmodule) | Soul全面净化 |
+| [`Spotify`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Spotify.sgmodule) | 会员配置、首页与搜索页去广告，含歌词补全与双语翻译；音质不能设为超高，启用后需重新登录。参数可关歌词/翻译。 |
 | [`Sub-Store`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/Sub-Store.sgmodule) | Sub-Store 订阅管理工具，定时任务每天 23:55。 |
 | [`YouTube (Music)`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/YouTube.sgmodule) | 过滤YouTube (Music)广告，增加画中画、字幕翻译、歌词翻译功能，支持后台播放。需要启用QUIC回退保护。不支持tvOS设备。 |
 | [`local`](https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Script/小熊拦截.sgmodule) | 小熊拦截｜本地自建规则合集 |
