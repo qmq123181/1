@@ -10,11 +10,11 @@ DOMAIN,aet.spotify.com,REJECT
 ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$ header-del if-none-match
 
 [URL Rewrite]
-^https:\/\/(spclient\.wg|.*-spclient)\.spotify\.com(:443)?\/pendragon _ reject-dict
+^https:\/\/(spclient\.wg|.*-spclient)\.spotify\.com(:443)?\/pendragon _ reject
 ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:ads\/|ad-logic\/|[^?#]*\/ad-on-app-open|premium-marketing\/upsellOffer) _ reject
-^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/watch-feed-entrypoints\/v\d\/discovery-from-seed _ reject-dict
-^https:\/\/[\w-]+-spclient\.spotify\.com(?::443)?\/pam-view-service\/ _ reject-dict
-37i9dQZF1EYkqdzj48dyYq _ reject-dict
+^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/watch-feed-entrypoints\/v\d\/discovery-from-seed _ reject
+^https:\/\/[\w-]+-spclient\.spotify\.com(?::443)?\/pam-view-service\/ _ reject
+37i9dQZF1EYkqdzj48dyYq _ reject
 
 [MITM]
 hostname = %APPEND% spclient.wg.spotify.com, *.spotify.com

@@ -3,6 +3,10 @@
 (function () {
     'use strict';
 
+    // 本地补丁：JavaScriptCore 引擎没有 clearTimeout，只有 WebView 引擎才有，
+    // 直接调用会抛 ReferenceError 导致面板永远停在初始文案。
+    var clearTimer = (typeof clearTimeout === 'function') ? clearTimeout : function () {};
+
     var panelVersion = 'v2.2.0';
     var policyCacheKey = 'zhiaon.memory-traffic.policy.v1';
     var policyGenerationKey = policyCacheKey + '.generation';
@@ -335,7 +339,7 @@
     function render() {
         if (closed) return;
         closed = true;
-        clearTimeout(deadline);
+        clearTimer(deadline);
         var perf = panels.performance || {}, status = panels.status || {};
         var memory = number(perf['memory-bytes']), uptime = number(perf.uptime);
         var down = interfaceTotal(panels.traffic, 'in'), up = interfaceTotal(panels.traffic, 'out');
