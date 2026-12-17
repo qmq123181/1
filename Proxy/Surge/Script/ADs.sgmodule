@@ -1826,6 +1826,10 @@ http-response-jq ^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getfeedfl
 http-response-jq ^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getchoicegoodsinfos 'del(.. | ."infoData"?)'
 
 # >>>>>>>>>>>>>>> 🟣 <<<<<<<<<<<<<<
+
+# > crunchyroll
+# hostname = beta-api.crunchyroll.com
+http-response-jq ^https?:\/\/beta-api\.crunchyroll\.com\/cms '(.. | objects | select(has("offset_ms")) | .offset_ms) = 99999999999999'
 [Map Local]
 # >>>>>>>>>>>>>>> ✅ 1 ✅ <<<<<<<<<<<<<<
 
