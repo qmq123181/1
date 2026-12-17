@@ -4557,6 +4557,10 @@ https://.+\.gamersky.com/v1/statisticAd data-type=text data="{}" status-code=200
 
 51信用卡管家 = type=http-response, pattern=^https?:\/\/api\.u51\.com\/generic-config-gateway\/api\/v\d\/guanjia\/me-tab2\/config, script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/ads/51card.js, requires-body=true, timeout=60, max-size=-1
 
+# > 555影视
+# hostname = vip7.fzwdyy.cn, *.qyfxgd.cn, *.weilai555.com, *.ecoliving168.com
+555影视广告 = type=http-response, pattern=^https?:\/\/[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*(?::\d+)?\/api\/v\d\/movie\/index_recommend, script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/ads/555Ad.js, requires-body=true, timeout=60, max-size=-1
+
 # >>>>>>>>>>>>>>> ✅ A ✅ <<<<<<<<<<<<<<
 
 # > 阿里巴巴
