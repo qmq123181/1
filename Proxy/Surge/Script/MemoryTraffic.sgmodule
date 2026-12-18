@@ -1,21 +1,24 @@
 #!name=内存流量监控
-#!desc=面板显示 Surge 内存占用、运行时长、接口速率与 Tailscale 状态（IPv4/IPv6、DERP、在线设备）。需 Surge iOS 6+ 并在 [General] 开启 http-api-mcp = true；脚本已镜像到本仓库，不走上游地址。
-#!author=许舟（https://github.com/zhiaon/Modules）；本地整理
-#!version=v2.2.0
+#!desc=面板显示 Surge 内存占用、运行时长、接口速率与流量计数，并列出配置里的 Tailscale 策略。只用普通 HTTP API（/v1/metrics、/v1/traffic/speed、/v1/profiles/current），不需要 MCP 订阅，[General] 里有 http-api 就能跑。
+#!author=许舟（https://github.com/zhiaon/Modules）；本地整理 v2.4.0 改用普通接口
+#!version=v2.4.0
 #!category=工具
 #!homepage=https://github.com/qmq123181/1
 
-# 原模块：https://son.zhiaon.top/m/memory-traffic.sgmodule
-# 脚本自 zhiaon/Modules 镜像至本仓库 copy/js/zhiaon_memory-traffic.js，上游删库不影响使用。
-# 读取依赖 Surge 内置 MCP：$httpAPI POST /v1/mcp 调 get_status / dump_runtime_data /
-# get_proxy_runtime_status / get_profile，需 http-api-mcp = true（iOS 6.0.0+）。
-# 进入面板时检查刷新（间隔 10 秒），脚本读取截止 7 秒；无 Tailscale 策略不影响其它分区。
+# 原模块：https://son.zhiaon.top/m/memory-traffic.sgmodule（v2.2.0，依赖 /v1/mcp）
+# 脚本由上游改写后放在本仓库 copy/js/memory-traffic.js（v2.4.0，纯普通接口）。
+# v2.4.0 变更：
+#   1) 去掉 $httpAPI POST /v1/mcp，改为 GET /v1/metrics + /v1/traffic/speed + /v1/profiles/current，
+#      iOS 上 MCP 属功能订阅，未解锁时 /v1/mcp 返回 403 而普通接口正常，换掉即可绕开。
+#   2) Tailscale 只显示配置里出现的段名（DERP/设备明细原先靠 MCP，已移除）。
+#   3) 面板注册名与脚本 $done 返回的 title 统一为「内存流量监控」，避免结果无法替换到面板。
+# 进入面板时检查刷新（间隔 10 秒），三段请求 7 秒截止；任一段失败都会在对应分区写出失败原因。
 
 [Panel]
 MemoryTraffic = title="内存流量监控",content="正在读取 Surge 状态…",style=info,script-name=memory-traffic,update-interval=10
 
 [Script]
-memory-traffic = type=generic,timeout=30,script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/zhiaon_memory-traffic.js,script-update-interval=86400
+memory-traffic = type=generic,timeout=30,script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/memory-traffic.js
 # 缓存仅保存策略名或确认未配置的结果，最长 5 分钟；配置重载或引擎启动时失效。
-memory-traffic-profile-reloaded = type=event,event-name=profile-reloaded,timeout=10,script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/zhiaon_memory-traffic.js,script-update-interval=86400,argument=invalidate-policy-cache
-memory-traffic-engine-started = type=event,event-name=engine-started,timeout=10,script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/zhiaon_memory-traffic.js,script-update-interval=86400,argument=invalidate-policy-cache
+memory-traffic-profile-reloaded = type=event,event-name=profile-reloaded,timeout=10,script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/memory-traffic.js,argument=invalidate-policy-cache
+memory-traffic-engine-started = type=event,event-name=engine-started,timeout=10,script-path=https://raw.githubusercontent.com/qmq123181/1/main/copy/js/memory-traffic.js,argument=invalidate-policy-cache
