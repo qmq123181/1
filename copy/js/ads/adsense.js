@@ -55,7 +55,7 @@
         } else {
             console.log('优量汇：响应无 ret 字段，原样放行');
         }
-    } else if (host === 'open.e.kuaishou.com' && method === 'POST') {
+    } else if (/^open\.e\.kuaishou\.(com|cn)$/.test(host) && method === 'POST') {
         console.log('快手联盟');
         if (body.result === 1) {
             // 错误码 https://u.kuaishou.com/home/detail/1158
