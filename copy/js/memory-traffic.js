@@ -1,16 +1,16 @@
-﻿// 内存流量监控 v2.4.0
-// 只依赖普通 HTTP API：GET /v1/metrics（Prometheus 文本）、/v1/traffic/speed、/v1/profiles/current
-// 不再使用 /v1/mcp（iOS 上 MCP 属功能订阅，未解锁返回 403），因此不需要 http-api-mcp = true。
+﻿// 内存流量监控 v2.4.1
+// 只依赖两个轻量普通接口：GET /v1/metrics（Prometheus 文本）、GET /v1/traffic/speed
+// 不用 /v1/mcp（iOS 上属功能订阅，未解锁 403）；也不用 /v1/profiles/current（实测一次 528 KB，面板每 10 秒刷一次太费）。
 // 面板注册名与脚本返回的 title 必须一致：两者都是「内存流量监控」。
 (function () {
     'use strict';
 
-    var VERSION = 'v2.4.0';
+    var VERSION = 'v2.4.1';
     var TITLE = '内存流量监控';
     var REF = 50 * 1024 * 1024;
     var MB = 1024 * 1024;
 
-    var slots = 3, closed = false, out = {};
+    var slots = 2, closed = false, out = {};
     setTimeout(function () { render(); }, 7000);
 
     function fmtBytes(n) {
@@ -92,23 +92,12 @@
         tick();
     });
 
-    get('/v1/profiles/current?sensitive=0', function (r, err) {
-        var d = { err: err || null, ts: [] };
-        if (!d.err) {
-            var t = asText(r), re = /^\[Tailscale([^\]\r\n]*)\]/gim, mm;
-            while ((mm = re.exec(t)) !== null) d.ts.push(mm[1].trim() || '(未命名)');
-        }
-        out.profile = d;
-        tick();
-    });
-
     function render() {
         if (closed) return;
         closed = true;
         var L = [];
         var mt = out.metrics || { err: '超时' };
         var sp = out.speed || { err: '超时' };
-        var pf = out.profile || { err: '超时' };
 
         L.push('【运行状态】');
         if (mt.err) {
@@ -145,12 +134,6 @@
         } else {
             L.push('计数：' + (mt.err || '读取失败'));
         }
-
-        L.push('');
-        L.push('【Tailscale】');
-        if (pf.err) L.push('配置：' + pf.err);
-        else if (!pf.ts.length) L.push('未发现 Tailscale 段');
-        else L.push('策略：' + pf.ts.join('、'));
 
         var now = new Date();
         L.push('');
