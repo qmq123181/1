@@ -1,3 +1,11 @@
+/* ===== Surge JSC 兼容补丁 2026-12-21 =====
+ * 原因：Surge 的 JavaScriptCore 引擎只提供 setTimeout，没有 setInterval。
+ * 上游脚本第 29 行调用了 setInterval(...,2725)，会抛 ReferenceError 并让整个脚本中止，
+ * 后面的 main()/done() 永远执行不到，于是会员解锁、去广告全部失效。
+ * 处理：在执行前补一个空实现。该定时器原本是反调试心跳，跑不跑都不影响改写逻辑。
+ * ========================================== */
+if (typeof setInterval === "undefined") { var setInterval = function () { return 0; }; }
+if (typeof clearInterval === "undefined") { var clearInterval = function () {}; }
 /*
  *
  *
