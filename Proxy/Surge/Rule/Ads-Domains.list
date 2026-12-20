@@ -1,0 +1,169 @@
+# 广告域名总集（Ads Domains）
+#
+# 覆盖：广告联盟 / 聚合 SDK / 各 App 自营广告位 / 从 App 二进制逆向出的广告链路
+#
+# 用法：Surge [Rule] 段加一行，必须放在 RULE-SET,Direct 之前
+#   RULE-SET,https://raw.githubusercontent.com/qmq123181/1/main/Proxy/Surge/Rule/Ads-Domains.list,REJECT-DROP,pre-matching
+#   放 Direct 之后的话，[Ruleset Direct] 里的 snssdk.com 之类会先把域名放行，这条永远轮不到
+#
+# 为什么用 REJECT-DROP 而不是 REJECT：DROP 直接丢包不回 RST，SDK 表现为「网络不可用→超时跳过」，
+# 不弹错误提示，也不会触发重新拉取。
+#
+# 维护：§1 手工维护（IPA 逆向，取消注释前先确认业务无影响）；
+#       §2 由 gen_ads_pick.py 生成，PICK-BEGIN / PICK-END 之间重跑会被覆盖，别手改。
+
+# ===== 穿山甲 / CSJ / GroMore（TT语音 CSJAdSDK.bundle，欢游静态集成）=====
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
+DOMAIN-SUFFIX,pglink.com
+DOMAIN-SUFFIX,csjplatform.com
+DOMAIN-SUFFIX,ad.oceanengine.com
+DOMAIN-SUFFIX,analytics.oceanengine.com
+DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,mon.toutiao.com
+DOMAIN-SUFFIX,mon.toutiaocloud.com
+DOMAIN-SUFFIX,mon.toutiaocloud.net
+DOMAIN-SUFFIX,monsetting.toutiao.com
+DOMAIN-SUFFIX,mon.snssdk.com
+DOMAIN-SUFFIX,mon.toutiaoapi.com
+DOMAIN-SUFFIX,dig.bdurl.net
+
+# ===== 优量汇 / 广点通（TT语音 GDTMobSDK.framework，欢游静态集成）=====
+DOMAIN-SUFFIX,gdt.qq.com
+DOMAIN-SUFFIX,adnet.qq.com
+DOMAIN-SUFFIX,e.qq.com
+DOMAIN-SUFFIX,gdtimg.com
+
+# ===== 快手联盟（TT语音 KSAdSDK.framework）=====
+DOMAIN-SUFFIX,open.e.kuaishou.com
+DOMAIN-SUFFIX,open.e.kuaishou.cn
+DOMAIN-SUFFIX,ad.e.kuaishou.com
+DOMAIN-SUFFIX,ksad.com
+
+# ===== 百度联盟（TT语音 baidumobadsdk.bundle）=====
+DOMAIN-SUFFIX,mobads.baidu.com
+DOMAIN-SUFFIX,mobads-logs.baidu.com
+DOMAIN-SUFFIX,mobads-pre-config.bj.bcebos.com
+DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com
+DOMAIN-SUFFIX,cpro.baidustatic.com
+DOMAIN-SUFFIX,pos.baidu.com
+
+# ===== Sigmob（TT语音二进制内 adservice/tm/tbsasv/dc.sigmob.cn）=====
+DOMAIN-SUFFIX,sigmob.cn
+DOMAIN-SUFFIX,sigmob.com
+
+# ===== 旺脉 ADX（TT语音 adwangmai_sdk.bundle）=====
+DOMAIN-SUFFIX,adwangmai.com
+
+
+# ===== §2 拾遗名单里筛出的广告联盟与自营广告位 =====
+# >>> PICK-BEGIN
+# -- 广告联盟 / 交易平台 / 聚合 SDK
+DOMAIN-SUFFIX,qttunion.com
+DOMAIN-SUFFIX,aiclk.com
+DOMAIN-SUFFIX,ubixioe.com
+DOMAIN-SUFFIX,fdxadiv.com
+DOMAIN-SUFFIX,tqezu.com
+DOMAIN-SUFFIX,mobrtb.com
+DOMAIN-SUFFIX,tanx.com
+DOMAIN-SUFFIX,adx.dictapis.cn
+DOMAIN-SUFFIX,tapad-platform.tapimg.com
+DOMAIN-SUFFIX,tap-dsp.iem.taptap.cn
+DOMAIN-SUFFIX,ssp-landing.taptap.cn
+DOMAIN-SUFFIX,adn.tapapis.cn
+DOMAIN-SUFFIX,ssp.vivo.com.cn
+DOMAIN-SUFFIX,ssp-sdk-config.uc.cn
+DOMAIN-SUFFIX,partner.uc.cn
+DOMAIN-SUFFIX,union.eff.qq.com
+DOMAIN-SUFFIX,com.qq.e.com
+DOMAIN-SUFFIX,bcom.qq.e.com
+DOMAIN-SUFFIX,tencent-ssp.66mobi.com
+DOMAIN-SUFFIX,halomobi.com
+DOMAIN-SUFFIX,mobsurl.com
+DOMAIN-SUFFIX,edimob.com
+DOMAIN-SUFFIX,somamobi.com
+DOMAIN-SUFFIX,domobcdn.com
+DOMAIN-SUFFIX,adbiding.com
+DOMAIN-SUFFIX,yfanads.com
+DOMAIN-SUFFIX,ugsdk.cn
+DOMAIN-SUFFIX,birdgesdk.com
+DOMAIN-SUFFIX,w2.gskwai.com
+DOMAIN-SUFFIX,kskwai.com
+DOMAIN-SUFFIX,adserviceretry.kglink.cn
+DOMAIN-SUFFIX,bigdata.ssp.samsung.com
+DOMAIN-SUFFIX,click.oneplus.com
+DOMAIN-SUFFIX,api.umengcn.org
+DOMAIN-SUFFIX,appsflyersdk.com
+DOMAIN-SUFFIX,app.adjust.io
+DOMAIN-SUFFIX,imageads.codoon.com
+# -- 字节系广告 / 推广落地
+DOMAIN-SUFFIX,oceanengine.com
+DOMAIN-SUFFIX,chengzijianzhan.com
+DOMAIN-SUFFIX,lf-reward-video.bytedcdn.com
+DOMAIN-SUFFIX,lf-cdn-tos.bytescm.com
+DOMAIN-SUFFIX,lf-fe.fqnovelstatic.com
+DOMAIN-SUFFIX,bdxiguaimg.com
+DOMAIN-SUFFIX,zlink.toutiao.com
+DOMAIN-SUFFIX,volcsiriusbd.com
+DOMAIN-SUFFIX,site.u-mob.cn
+# -- 百度
+DOMAIN-SUFFIX,pcdn-tracker.baidu.com
+DOMAIN-SUFFIX,recommend_list.baidu.com
+DOMAIN-SUFFIX,activity.baidu.com
+DOMAIN-SUFFIX,fc-ccimage.baidu.com
+DOMAIN-SUFFIX,fclickv4.baidu.com
+DOMAIN-SUFFIX,nourl.ubs.baidu.com
+DOMAIN-SUFFIX,fakeurl.virtual.baidu.com
+DOMAIN-SUFFIX,dss0.bdstatic.com
+DOMAIN-SUFFIX,staticsns.cdn.bcebos.com
+# -- 腾讯 / QQ
+DOMAIN-SUFFIX,static.qblv.qq.com
+DOMAIN-SUFFIX,qbuc.html5.qq.com
+DOMAIN-SUFFIX,ug.qbimg.qq.com
+DOMAIN-SUFFIX,mcdn.kandian.qq.com
+DOMAIN-SUFFIX,apponline.research.qq.com
+DOMAIN-SUFFIX,business-ad.cdn-go.cn
+# -- 阿里 / 京东 / 拼多多
+DOMAIN-SUFFIX,tbexpand.alicdn.com
+DOMAIN-SUFFIX,pigeon.alicdn.com
+DOMAIN-SUFFIX,ugapi.alipay.com
+DOMAIN-SUFFIX,mktm.jd.com
+DOMAIN-SUFFIX,at.pinduoduo.com
+DOMAIN-SUFFIX,lp.pinduoduo.com
+# -- 各 App 自营广告位
+DOMAIN-SUFFIX,open.ximalaya.com
+DOMAIN-SUFFIX,adsehera.ximalaya.com
+DOMAIN-SUFFIX,adbehaviorhera.ximalaya.com
+DOMAIN-SUFFIX,ggx02.miguvideo.com
+DOMAIN-SUFFIX,ggic01.miguvideo.com
+DOMAIN-SUFFIX,ggtagcache.cmvideo.cn
+DOMAIN-SUFFIX,adsfile.kugou.com
+DOMAIN-SUFFIX,gad.kugou.com
+DOMAIN-SUFFIX,voowebpbssdl.kugou.com
+DOMAIN-SUFFIX,gdc.hupucdn.com
+DOMAIN-SUFFIX,nur.hupu.com
+DOMAIN-SUFFIX,hss.hupu.com
+DOMAIN-SUFFIX,themis.hupu.com
+DOMAIN-SUFFIX,activity-static.hoopchina.com.cn
+DOMAIN-SUFFIX,open-iflow.meizu.com
+DOMAIN-SUFFIX,tongji-resl.meizu.com
+DOMAIN-SUFFIX,open.oppomobile.com
+DOMAIN-SUFFIX,bc-ad-vod.zdmimg.com
+DOMAIN-SUFFIX,jr-ad.ctrip.com
+DOMAIN-SUFFIX,adimg.uve.weibo.com
+DOMAIN-SUFFIX,sdkapp.uve.weibo.com
+DOMAIN-SUFFIX,bootpreload.uve.weibo.com
+DOMAIN-SUFFIX,salesleads.autohome.com.cn
+DOMAIN-SUFFIX,rtawin.daikuan.360.cn
+DOMAIN-SUFFIX,e-ad-monitor.huya.com
+# >>> PICK-END
+
+# ===== 以下为「可能误伤」组，确认业务无影响再取消注释 =====
+# 字节内容 CDN，可能承载非广告图片/视频
+#DOMAIN-SUFFIX,pstatp.com
+#DOMAIN-SUFFIX,byteimg.com
+#DOMAIN-SUFFIX,snssdk.com
+# 快手内容 CDN（开屏跳过后的落地页素材）
+#DOMAIN-SUFFIX,kwaicdn.com
+# 优推 / 多盟(DM) / MS / Oct(OctCore) / PTG 五家的接入域名未在二进制里以明文出现（运行时拼接），
+# 需要抓包定位：在 Surge 请求列表里按 SDK 特征路径（/api/ad、/sdk/cfg、/v1/splash 等）反查后再补。
