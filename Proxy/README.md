@@ -170,7 +170,7 @@ Egern 规则：`Emby.list`、`Proxy.list`、`Reject.list`、`Tiktok1.list`、`Yo
 | 66 | `sub-store-org_sub-store_sub-store-1.min_53973a.js` | 订阅管理｜订阅聚合管理面板（工具类） | Sub-Store |
 | 67 | `venenosix24_ivy-script_coolapk_redirect.js` | 酷安｜去广告 | 酷安 |
 | 68 | `weigiegie_666_7dong.js` | 综合 App｜解锁合集（B 站画质、网盘、会员类接口改写） | APP |
-| 69 | `weigiegie_666_bdyy.js` | 波点音乐｜去广告、部分功能解锁 | 波点音乐 |
+| 69 | `weigiegie_666_bdyy_v2.js` | 波点音乐｜去广告、部分功能解锁 | 波点音乐 |
 | 70 | `weigiegie_666_keep.js` | 综合 App｜解锁合集（B 站画质、网盘、会员类接口改写） | APP |
 | 71 | `weigiegie_666_ximalaya.js` | 喜马拉雅｜去广告 | qx_ximalaya |
 | 72 | `wf021325_qx_jd_price.js` | 京东｜去广告、页面净化 | 京东 |
