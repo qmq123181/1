@@ -93,8 +93,6 @@
 | `Proxy/Surge/Rule/Ads-Domains.list` | 广告域名总集：各广告联盟 / 聚合 SDK / 自营广告位 / IPA 逆向链路，123 条。用于 `RULE-SET,...,REJECT-DROP,pre-matching`，必须放在 `RULE-SET,Direct` 之前 |
 | `Proxy/Surge/Rule/Direct.list` | 直连域名清单 |
 | `Proxy/Surge/Rule/10007re.list` | 空占位 |
-| `Proxy/Surge/Rule/Reject.list` | 旧版（已并入 `Ads-Domains.list`，保留兼容） |
-| `Proxy/Surge/Rule/tt-hy-ads.list` | 旧版（已并入 `Ads-Domains.list`，保留兼容） |
 
 Egern 规则：`Emby.list`、`Proxy.list`、`Reject.list`、`Tiktok1.list`、`Youtube1.list`。
 
